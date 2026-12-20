@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mamipour/setod-ai-frontend/main/public/logo.svg" alt="Setod" width="56" />
+  <img src="https://raw.githubusercontent.com/mamipour/setod-ai-frontend-oibc/main/public/logo.svg" alt="Setod" width="56" />
 </p>
 
 <h1 align="center">Setod — API</h1>
 
 Backend for [Setod](https://setod.com): an AI agent platform for small-business back-office work. You write instructions in plain English, attach the accounts the agent may use, and put it on a schedule. When it wakes up, a model you already pay for (OpenAI or Anthropic) reads the instructions, looks at those accounts, and acts.
 
-This repo is the FastAPI API, Postgres schema, and the scheduler worker. The dashboard lives in [`setod-ai-frontend`](https://github.com/mamipour/setod-ai-frontend).
+This repo is the FastAPI API, Postgres schema, and the scheduler worker. The dashboard lives in [`setod-ai-frontend-oibc`](https://github.com/mamipour/setod-ai-frontend-oibc).
 
 ## What it does
 
@@ -117,5 +117,5 @@ alembic/          migrations
 
 ## Related
 
-- Dashboard: [setod-ai-frontend](https://github.com/mamipour/setod-ai-frontend)
+- Dashboard: [setod-ai-frontend-oibc](https://github.com/mamipour/setod-ai-frontend-oibc)
 - Product: [setod.com](https://setod.com)
